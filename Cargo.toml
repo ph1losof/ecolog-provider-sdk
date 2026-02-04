@@ -14,7 +14,7 @@ default = []
 
 [dependencies]
 # Re-exports from abundantis for protocol types
-abundantis = { path = "../abundantis", features = ["remote"] }
+abundantis = { version ="0.3.0", features = ["remote"] }
 
 # Async runtime
 tokio = { version = "1.0", features = ["io-std", "io-util", "sync", "rt", "rt-multi-thread", "macros"] }
